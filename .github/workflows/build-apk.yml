@@ -23,8 +23,8 @@ jobs:
           java-version: "17"
           cache: gradle
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+      # Android SDK sudah terpasang di runner ubuntu-latest (ANDROID_HOME),
+      # jadi tidak perlu setup-android lagi — langkah itu yang bikin gagal.
 
       - name: Build release APK
         run: |
