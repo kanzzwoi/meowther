@@ -7,11 +7,11 @@ plugins {
 }
 
 android {
-    namespace = "com.weatherclone.app"
+    namespace = "id.meowku.meowther"
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "com.weatherclone.app"
+        applicationId = "id.meowku.meowther"
         minSdk = 29
         targetSdk = 36
         versionCode = 5
